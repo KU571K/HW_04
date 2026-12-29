@@ -1,0 +1,76 @@
+{
+  "N": 85430,
+  "control": 17051,
+  "groups": 2796,
+  "positive": 529,
+  "seconds": {
+    "1": 81497,
+    "2": 1923,
+    "3": 29
+  },
+  "max_minute": 13,
+  "busy_10m": 75,
+  "rule": 272.54239751334234,
+  "model": 245.8132640314351,
+  "fpr_rule": 0.01743130371625711,
+  "fpr_model": 0.01785498123713836,
+  "low": -8.94595155663605,
+  "high": 68.42592222581645,
+  "versions": {
+    "153": {
+      "weights": "d1862895f337",
+      "config": "fb63952a4f89",
+      "thresholds": {
+        "rule": 13.998902812037493,
+        "A": 9.0705,
+        "B": 11.316043363950055
+      },
+      "features": "history-7d-v1",
+      "request": "score-v1"
+    },
+    "159": {
+      "weights": "38305a5f7e64",
+      "config": "0dcadd7b06fd",
+      "thresholds": {
+        "rule": 12.7677,
+        "A": 12.289240606227416,
+        "B": 10.594478483688476
+      },
+      "features": "history-7d-v1",
+      "request": "score-v1"
+    },
+    "165": {
+      "weights": "da8162365305",
+      "config": "47301b13f7c5",
+      "thresholds": {
+        "rule": 11.982247128975265,
+        "A": 30.338781147605594,
+        "B": 31.113363189802904
+      },
+      "features": "history-7d-v1",
+      "request": "score-v1"
+    },
+    "171": {
+      "weights": "a3ca5b4116dd",
+      "config": "1b12221a1dd2",
+      "thresholds": {
+        "rule": 14.33820952469365,
+        "A": 38.331763490437645,
+        "B": 40.58925009932472
+      },
+      "features": "history-7d-v1",
+      "request": "score-v1"
+    },
+    "177": {
+      "weights": "3b801ad1ae34",
+      "config": "905e426c908a",
+      "thresholds": {
+        "rule": 11.336521696733302,
+        "A": 42.781654786735366,
+        "B": 41.70312820556305
+      },
+      "features": "history-7d-v1",
+      "request": "score-v1"
+    }
+  }
+}
